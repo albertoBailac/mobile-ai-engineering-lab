@@ -64,6 +64,8 @@ For iOS, use Xcode 26.6 and run the build, unit-test, and UI-test commands docum
 
 Repository rules live in [`AGENTS.md`](AGENTS.md), while repeatable implementation and review workflows live in `.agents/skills/`. Codex is the primary supported agent; Claude Code integration is optional and uses the same canonical instructions. The workflow and privacy boundaries are documented in [AI-assisted development](docs/ai-assisted-development.md).
 
+The [FocusLab Figma workflow](docs/design/focuslab-figma-native-ai-module.md) records the Android Code to Design pilot, its evidence, and its limitations.
+
 ## Roadmap
 
 - Polish FocusLab with durable user preferences and notifications only after defining their product requirements.
